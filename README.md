@@ -1,0 +1,1 @@
+This project implements matrix multiplication in C using both serial and parallel (OpenMP) approaches. It reads two input matrices from files, multiplies them, and prints the result. The parallel version leverages OpenMP to speed up computation by distributing the workload across multiple threads.
